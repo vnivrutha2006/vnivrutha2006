@@ -21,7 +21,7 @@ Languages
 
 AI / ML
 
-"Machine Learning" "Artificial Intelligence" "CNN" "Data Analysis"
+"Machine Learning" "Artificial Intelligence" "Data Analysis"
 
 Tools & Technologies
 
